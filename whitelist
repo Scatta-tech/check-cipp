@@ -1,0 +1,7 @@
+{
+  "urlAllowlist": [
+    "https://*.kroger.com",
+    "https://sabretech.com",	
+	"https://kroger.com"
+  ]
+}
